@@ -1,0 +1,12 @@
+edge_profile/
+linkedin_cookies.pkl
+__pycache__/
+*.pyc
+debug_log.txt
+debug_gen_log.txt
+last_scraped_profile.txt
+last_scraped_posts.txt
+
+reproduction_output.txt
+reproduce_gen.py
+*.csv

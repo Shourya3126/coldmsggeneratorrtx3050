@@ -1,0 +1,9 @@
+streamlit
+requests
+beautifulsoup4
+pdfplumber
+python-docx
+pandas
+selenium>=4.10.0
+webdriver-manager
+fpdf
